@@ -87,7 +87,7 @@ All below S2 unless stated.
 | Tara in NP Durmitor | Closed 1 October–1 May. Within NP: Mondays prohibited, other days fishing 14–19 only. Other permanent reach prohibitions also exist. |
 | Durmitor lakes | Malo Crno, Zminje, Pošćensko, Valovito, Švablje: prohibited. Do not conflate Veliko Crno with Malo Crno. Zminičko is not Zminje. |
 | Crno Lake | Park seasonal opening plus daily restrictions; 2026 reportedly ended 30 September (S9); show confirmation-required for future season. |
-| Tara regional reach closures | Ravnjak mouth→Splavišta; Druga Bijela Vrela→Tepca bridge; right bank Splavišta→Sušica mouth and entire Mlinski potok: prohibited. Municipality Kolašin: Žuti Krš new bridge→Val, closure until 1 April 2027. Regional Tara town markers are not proof that city-centre reach is open. |
+| Tara regional reach closures | Ravnjak mouth→Splavišta; Druga Bijela Vrela→Tepca bridge; right bank Splavišta→Sušica mouth and entire Mlinski potok: prohibited. Municipality Kolašin: the Tara from the new bridge at Žuti Krš downstream to Val and the Mrtvica from Sastavci to Bijele Nerine are exceptions to the Kolašin closure until 1 April 2027 (official June order, Article 2). Species, season and local rules still apply. Regional Tara town markers are not proof that city-centre reach is open. |
 | Lepešnica, Mojkovac | Only Wednesdays and Fridays 11–18, C&R. |
 | Ćehotina, Pljevlja | 1 Jan–1 March closure except Otilovići and Borovica lakes and named fly-fishing reaches. Kozička mouth→Zemunac plus listed tributaries closed 1 Oct–1 May. Additional multi-year urban reaches closed until Apr 2029. |
 | Ćehotina, Bijelo Polje | 1 Oct–1 May. |
@@ -96,6 +96,11 @@ All below S2 unless stated.
 | Nikšić sanctuaries | Blato Matanovića, Rastovačka, Gračanica, Bistrica, Perućica spring 250m to Buk, Glibovačko spring, named upper Liverovići part, Zaslapnica: until 1 July 2029. |
 
 Other northern tributary bans exist (Berane, Bijelo Polje, Rožaje, Šavnik); app should say full legal list is broader than plotted places. Entire freshwater national list includes night bans: spring 20–05, summer 21–04, autumn 19–06, winter 17–06, except designated night carp discipline. Month picker is not an hour/day-of-week permission engine.
+
+## Targeted legal corrections — 2026-12-11
+
+- [Official Gazette 75/2026, item 1396, Article 2](https://www.sluzbenilist.me/propisi/394601/download#page=2): separate the Kolašin closure from its two named reach exceptions. No change to Tara markers, other reach closures or seasonal filters.
+- [Official Gazette 133/2026, item 2298, Article 1](https://www.sluzbenilist.me/propisi/398070/download): deleted Article 2, paragraph 20, which had banned fishing from vessels in the fishing waters of Nikšić and Podgorica. This does not override local rules, permit conditions or national night restrictions.
 
 ## Marine parks (PRIMARY S4, p.9–10; current manager links S5)
 
